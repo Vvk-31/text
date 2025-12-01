@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-30T16:03:29 IST" name="Localization Test Suite" finished-at="2025-11-30T16:03:30 IST" duration-ms="1238">
+    <groups>
+    </groups>
+    <test started-at="2025-11-30T16:03:29 IST" name="Universal Localization Tests" finished-at="2025-11-30T16:03:30 IST" duration-ms="1238">
+      <class name="com.automation.tests.UniversalLocalizationTests">
+        <test-method is-config="true" signature="setUpLocalization()[pri:0, instance:com.automation.tests.UniversalLocalizationTests@306f16f3]" started-at="2025-11-30T16:03:29 IST" name="setUpLocalization" finished-at="2025-11-30T16:03:30 IST" duration-ms="1143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpLocalization -->
+        <test-method signature="testAllScreensLocalization(java.lang.String)[pri:0, instance:com.automation.tests.UniversalLocalizationTests@306f16f3]" started-at="2025-11-30T16:03:30 IST" name="testAllScreensLocalization" data-provider="languages" finished-at="2025-11-30T16:03:30 IST" duration-ms="19" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[scan_code]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAllScreensLocalization -->
+        <test-method signature="testAllScreensLocalization(java.lang.String)[pri:0, instance:com.automation.tests.UniversalLocalizationTests@306f16f3]" started-at="2025-11-30T16:03:30 IST" name="testAllScreensLocalization" data-provider="languages" finished-at="2025-11-30T16:03:30 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[login_flow]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAllScreensLocalization -->
+        <test-method signature="testAllScreensLocalization(java.lang.String)[pri:0, instance:com.automation.tests.UniversalLocalizationTests@306f16f3]" started-at="2025-11-30T16:03:30 IST" name="testAllScreensLocalization" data-provider="languages" finished-at="2025-11-30T16:03:30 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[main_flow (spanish_mexico)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAllScreensLocalization -->
+      </class> <!-- com.automation.tests.UniversalLocalizationTests -->
+    </test> <!-- Universal Localization Tests -->
+  </suite> <!-- Localization Test Suite -->
+</testng-results>
